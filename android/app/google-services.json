@@ -1,0 +1,82 @@
+{
+  "project_info": {
+    "project_number": "681479051352",
+    "project_id": "orthoconnect-d07ca",
+    "storage_bucket": "orthoconnect-d07ca.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:681479051352:android:8e50220087ca1e6db2522d",
+        "android_client_info": {
+          "package_name": "com.example.knee_monitor_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "681479051352-82302k56a37rhq9poq78pe1m5lc108iu.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCGuLflTHFAepWJdOk1a_yc_cvyDts-S-s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "681479051352-82302k56a37rhq9poq78pe1m5lc108iu.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "681479051352-brbfljjn9rhm3i21nusdlejid0kfn657.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.annapurna.kneemonitorApp"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:681479051352:android:a2db96034ddaaf95b2522d",
+        "android_client_info": {
+          "package_name": "com.orthoconnect.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "681479051352-82302k56a37rhq9poq78pe1m5lc108iu.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCGuLflTHFAepWJdOk1a_yc_cvyDts-S-s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "681479051352-82302k56a37rhq9poq78pe1m5lc108iu.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "681479051352-brbfljjn9rhm3i21nusdlejid0kfn657.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.annapurna.kneemonitorApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
